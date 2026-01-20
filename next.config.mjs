@@ -10,7 +10,6 @@ const nextConfig = {
     config.resolve.alias.canvas = false;
     return config;
   },
-  turbopack: false,
 }
 
 export default nextConfig
